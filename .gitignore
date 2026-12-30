@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+DerivedData/
+*.app
+*.zip
+*.icns
+work/
+outputs/
